@@ -96,10 +96,10 @@ const samplePlaces = [
     ticketPrice: '150.000đ - 500.000đ tuỳ tuyến tham quan',
     bestTime: 'Tháng 12 - Tháng 4 (mùa khô - ngắm chim)',
     heroImage:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7c/Tr%C3%A0m_Chim%2C_Tam_N%C3%B4ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p%2C_Vietnam_-_panoramio.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/9/95/Tr%C3%A0m_Chim%2C_TL843%2C_Tam_N%C3%B4ng_%C4%90%E1%BB%93ng_th%C3%A1p_-_panoramio.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7c/Tr%C3%A0m_Chim%2C_Tam_N%C3%B4ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p%2C_Vietnam_-_panoramio.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31427.69891657099!2d105.534!3d10.7067',
@@ -160,9 +160,9 @@ const samplePlaces = [
     ticketPrice: '50.000đ - 150.000đ tuỳ dịch vụ',
     bestTime: 'Quanh năm, đẹp nhất mùa nước nổi',
     heroImage:
-      'https://images.unsplash.com/photo-1499696010180-025ef6e1a8f9?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/e/ea/X%E1%BA%BBo_qu%C3%BDt.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1473445730015-841f29a9490b?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/8/82/Xeo_quyt.jpg',
       'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=80',
     ],
     mapEmbed:
@@ -191,9 +191,9 @@ const samplePlaces = [
     ticketPrice: '30.000đ vé vào cổng, dịch vụ xuồng từ 150.000đ',
     bestTime: 'Tháng 5 - tháng 8 (mùa sen nở)',
     heroImage:
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/5/56/Lotus_Island.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/5/56/Lotus_Island.jpg',
       'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=80',
     ],
     mapEmbed:
@@ -223,10 +223,10 @@ const samplePlaces = [
     ticketPrice: '30.000đ/người',
     bestTime: 'Quanh năm, tránh giờ nắng gắt',
     heroImage:
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/a2/Home_of_Huynh_Thuy_Le.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/a2/Home_of_Huynh_Thuy_Le.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/8/81/La_maison_de_Huynh_Thuy_Le_%28Sa_Dec%2C_Vietnam%29_%286663002673%29.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.123!2d105.7455!3d10.2905',
@@ -255,10 +255,10 @@ const samplePlaces = [
     ticketPrice: 'Miễn phí, thuê xuồng 100.000đ - 200.000đ',
     bestTime: 'Sáng sớm 5h - 8h (nhộn nhịp nhất)',
     heroImage:
-      'https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/c/cb/Vietnam_08_-_111_-_Cai_Be_floating_market_%283185885502%29.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/c/cb/Vietnam_08_-_111_-_Cai_Be_floating_market_%283185885502%29.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/3/30/Vietnam_08_-_121_-_Cai_Be_floating_market_%283185902412%29.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31444.0128!2d105.758!3d10.481',
@@ -286,10 +286,10 @@ const samplePlaces = [
     ticketPrice: 'Miễn phí tham quan, mua chiếu từ 150.000đ',
     bestTime: 'Quanh năm, đẹp nhất mùa khô',
     heroImage:
-      'https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/5/57/Sedge_mat_manufacture_02.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/5/57/Sedge_mat_manufacture_02.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/0/06/Sedge_mat_manufacture_03.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31444.0128!2d105.758!3d10.481',
@@ -317,10 +317,10 @@ const samplePlaces = [
     ticketPrice: '100.000đ - 300.000đ tuỳ tour',
     bestTime: 'Tháng 12 - tháng 4 (mùa khô, nhiều chim)',
     heroImage:
-      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7d/KDLST_Gao_Giong.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7d/KDLST_Gao_Giong.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7c/Tr%C3%A0m_Chim%2C_Tam_N%C3%B4ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p%2C_Vietnam_-_panoramio.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31444.0128!2d105.758!3d10.481',
@@ -349,10 +349,10 @@ const samplePlaces = [
     ticketPrice: 'Miễn phí',
     bestTime: 'Quanh năm, đẹp nhất sáng sớm',
     heroImage:
-      'https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/d/d4/Ki%E1%BA%BFn_An_Cung_1.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/d/d4/Ki%E1%BA%BFn_An_Cung_1.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/b/b5/Ki%E1%BA%BFn_An_Cung_3.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.123!2d105.7455!3d10.2905',
@@ -380,10 +380,10 @@ const samplePlaces = [
     ticketPrice: '50.000đ vé vào cổng, xoài từ 40.000đ/kg',
     bestTime: 'Tháng 3 - tháng 5 (mùa xoài chín)',
     heroImage:
-      'https://images.unsplash.com/photo-1605027990121-1c0b0c0c0c0c?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/3/3b/Mango%26Pineapple1.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1605027990121-1c0b0c0c0c0c?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1605027990121-1c0b0c0c0c0c?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/3/3b/Mango%26Pineapple1.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/3/3b/Mango%26Pineapple1.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31444.0128!2d105.758!3d10.481',
@@ -411,10 +411,10 @@ const samplePlaces = [
     ticketPrice: 'Miễn phí tham quan, bánh từ 80.000đ/kg',
     bestTime: 'Quanh năm',
     heroImage:
-      'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/8/8a/Prawn_Cracker_with_Black_Pepper.jpg',
     ],
     mapEmbed:
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.123!2d105.7455!3d10.2905',
@@ -452,7 +452,7 @@ Cá lóc nướng cuốn lá sen non, lẩu cá linh bông điên điển, cơm 
     thumbnail:
       'https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80',
     heroImage:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7c/Tr%C3%A0m_Chim%2C_Tam_N%C3%B4ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p%2C_Vietnam_-_panoramio.jpg',
     status: 'published',
     publishedAt: new Date('2024-08-01'),
     readingTime: 7,
@@ -545,9 +545,9 @@ Nhà cổ Huỳnh Thủy Lê được xây dựng năm 1895, là sự kết hợ
 Nhà cổ mở cửa hàng ngày từ 7h - 17h, giá vé 30.000đ/người. Có thuyết minh audio bằng tiếng Việt, Anh và Pháp.`,
     tags: ['Lịch sử', 'Sa Đéc', 'Văn hóa'],
     thumbnail:
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/a2/Home_of_Huynh_Thuy_Le.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/8/81/La_maison_de_Huynh_Thuy_Le_%28Sa_Dec%2C_Vietnam%29_%286663002673%29.jpg',
     status: 'published',
     publishedAt: new Date('2024-07-15'),
     readingTime: 8,
@@ -584,9 +584,9 @@ Từ tháng 8 đến tháng 11, nước từ sông Mekong dâng cao, làm ngập
 - Thời điểm đẹp nhất: sáng sớm 5h - 8h`,
     tags: ['Mùa nước nổi', 'Sinh thái', 'Trải nghiệm'],
     thumbnail:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7c/Tr%C3%A0m_Chim%2C_Tam_N%C3%B4ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p%2C_Vietnam_-_panoramio.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1473445730015-841f29a9490b?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/8/82/Xeo_quyt.jpg',
     status: 'published',
     publishedAt: new Date('2024-09-20'),
     readingTime: 9,
@@ -623,9 +623,9 @@ Làng chiếu Định Yên có lịch sử hơn 100 năm, nổi tiếng với ng
 Chiếu Định Yên có giá từ 150.000đ - 500.000đ tùy kích thước và hoa văn. Du khách có thể mua trực tiếp tại làng hoặc đặt hàng online.`,
     tags: ['Làng nghề', 'Văn hóa', 'Thủ công'],
     thumbnail:
-      'https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/5/57/Sedge_mat_manufacture_02.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/0/06/Sedge_mat_manufacture_03.jpg',
     status: 'published',
     publishedAt: new Date('2024-08-25'),
     readingTime: 6,
@@ -661,9 +661,9 @@ Chợ nổi hoạt động từ 5h sáng đến 12h trưa, nhộn nhịp nhất 
 - Mặc quần áo thoải mái và mang theo áo mưa`,
     tags: ['Văn hóa', 'Trải nghiệm', 'Ẩm thực'],
     thumbnail:
-      'https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/c/cb/Vietnam_08_-_111_-_Cai_Be_floating_market_%283185885502%29.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/3/30/Vietnam_08_-_121_-_Cai_Be_floating_market_%283185902412%29.jpg',
     status: 'published',
     publishedAt: new Date('2024-10-10'),
     readingTime: 7,
@@ -704,9 +704,9 @@ Xoài cát chu chín rộ từ tháng 3 đến tháng 5, đây là thời điể
 Vườn xoài tại xã Mỹ Thọ, huyện Cao Lãnh, mở cửa từ 7h - 17h hàng ngày.`,
     tags: ['Đặc sản', 'Trải nghiệm', 'Ẩm thực'],
     thumbnail:
-      'https://images.unsplash.com/photo-1605027990121-1c0b0c0c0c0c?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/3/3b/Mango%26Pineapple1.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1605027990121-1c0b0c0c0c0c?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/3/3b/Mango%26Pineapple1.jpg',
     status: 'published',
     publishedAt: new Date('2024-04-15'),
     readingTime: 5,
@@ -744,9 +744,9 @@ Làng bánh phồng tôm Sa Giang nổi tiếng với nghề làm bánh thủ c�
 Làng bánh phồng tôm tại xã Tân Phú Đông, TP. Sa Đéc, mở cửa từ 7h - 17h hàng ngày.`,
     tags: ['Làng nghề', 'Đặc sản', 'Ẩm thực'],
     thumbnail:
-      'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/8/8a/Prawn_Cracker_with_Black_Pepper.jpg',
     status: 'published',
     publishedAt: new Date('2024-11-01'),
     readingTime: 6,
@@ -780,9 +780,9 @@ Khu du lịch có hệ sinh thái ngập nước phong phú với nhiều loài 
 Khu du lịch mở cửa từ 6h - 18h hàng ngày. Thời điểm đẹp nhất là sáng sớm (6h - 8h) khi chim hoạt động nhiều nhất.`,
     tags: ['Sinh thái', 'Trải nghiệm', 'Chim'],
     thumbnail:
-      'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7d/KDLST_Gao_Giong.jpg',
     heroImage:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/7/7c/Tr%C3%A0m_Chim%2C_Tam_N%C3%B4ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p%2C_Vietnam_-_panoramio.jpg',
     status: 'published',
     publishedAt: new Date('2024-08-30'),
     readingTime: 7,
@@ -804,10 +804,10 @@ const sampleFoods = [
     priceRange: 'giá rẻ',
     location: 'Chợ Sa Đéc, các quán hủ tiếu ven đường',
     specialty: 'Đặc sản Sa Đéc',
-    image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/H%E1%BB%A7_ti%E1%BA%BFu_h%E1%BA%A3i_s%E1%BA%A3n_kh%C3%B4_h%C3%A0_ti%C3%AAn.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/H%E1%BB%A7_ti%E1%BA%BFu_h%E1%BA%A3i_s%E1%BA%A3n_kh%C3%B4_h%C3%A0_ti%C3%AAn.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/6/6e/H%E1%BB%A7_ti%E1%BA%BFu_h%E1%BA%A3i_s%E1%BA%A3n_kh%C3%B4_h%C3%A0_ti%C3%AAn.jpg',
       'https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=1000&q=80',
     ],
     ingredients: [
@@ -848,7 +848,7 @@ const sampleFoods = [
     heroImage: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80',
     gallery: [
       'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
     ],
     ingredients: [
       'Vịt thả đồng',
@@ -883,10 +883,10 @@ const sampleFoods = [
     priceRange: 'giá rẻ',
     location: 'Các quán ăn ven đường, chợ địa phương',
     specialty: 'Đặc sản miền Tây',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
       'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80',
     ],
     ingredients: [
@@ -923,11 +923,11 @@ const sampleFoods = [
     priceRange: 'giá rẻ',
     location: 'Làng bánh phồng tôm Sa Giang, Sa Đéc',
     specialty: 'Đặc sản Sa Đéc',
-    image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/8/8a/Prawn_Cracker_with_Black_Pepper.jpg',
     ],
     ingredients: ['Tôm tươi', 'Bột năng', 'Bột gạo', 'Gia vị', 'Dầu ăn'],
     cookingMethod:
@@ -953,10 +953,10 @@ const sampleFoods = [
     priceRange: 'giá rẻ',
     location: 'Lai Vung, Đồng Tháp',
     specialty: 'Đặc sản Lai Vung',
-    image: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nem_chua.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nem_chua.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nem_chua.jpg',
       'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80',
     ],
     ingredients: [
@@ -993,10 +993,10 @@ const sampleFoods = [
     priceRange: 'trung bình',
     location: 'Các nhà hàng sinh thái, khu du lịch Tràm Chim, Xẻo Quýt',
     specialty: 'Đặc sản mùa sen',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
       'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80',
     ],
     ingredients: [
@@ -1069,10 +1069,10 @@ const sampleFoods = [
     priceRange: 'trung bình',
     location: 'Các nhà hàng sinh thái, khu du lịch',
     specialty: 'Đặc sản mùa sen',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
       'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80',
     ],
     ingredients: [
@@ -1141,11 +1141,11 @@ const sampleFoods = [
     priceRange: 'giá rẻ',
     location: 'Các quán bánh xèo ven đường, chợ địa phương',
     specialty: 'Đặc sản miền Tây',
-    image: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nem_chua.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nem_chua.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/c/cf/Nem_chua.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
     ],
     ingredients: [
       'Bột gạo',
@@ -1180,11 +1180,11 @@ const sampleFoods = [
     priceRange: 'trung bình',
     location: 'Các làng nghề, chợ địa phương, đặc biệt dịp Tết',
     specialty: 'Đặc sản Tết Đồng Tháp',
-    image: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/4/4d/Prawn_Cracker.jpg',
+      'https://upload.wikimedia.org/wikipedia/commons/8/8a/Prawn_Cracker_with_Black_Pepper.jpg',
     ],
     ingredients: [
       'Gạo nếp',
@@ -1252,10 +1252,10 @@ const sampleFoods = [
     priceRange: 'giá rẻ',
     location: 'Các nhà hàng, quán ăn địa phương',
     specialty: 'Đặc sản miền Tây',
-    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
+    heroImage: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
     gallery: [
-      'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=80',
+      'https://upload.wikimedia.org/wikipedia/commons/a/ad/Bun_Mam_Soc_Trang_-_fish%2C_prawns%2C_pork_-_Vinh_Long_Market_VND20000_-_1.jpg',
       'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=80',
     ],
     ingredients: [
