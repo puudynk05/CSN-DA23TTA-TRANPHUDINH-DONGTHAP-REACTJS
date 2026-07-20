@@ -27,7 +27,7 @@ app.use(
       if (allowedOrigins.indexOf(origin) !== -1) {
         callback(null, true);
       } else {
-        callback(null, true); // Tạm thời cho phép tất cả trong development
+        callback(new Error('Không được phép truy cập bởi CORS'));
       }
     },
     credentials: true,
