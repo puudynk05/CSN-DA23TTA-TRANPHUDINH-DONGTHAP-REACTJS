@@ -8,7 +8,7 @@ interface Props {
 
 export const FoodCard = ({ food }: Props) => {
   const image = 'image' in food ? food.image : food.heroImage || food.image || '';
-  const description = 'description' in food ? food.description : food.summary || food.description || '';
+  const description = ('summary' in food && food.summary) || food.description || '';
   const location = 'location' in food ? food.location : '';
   const priceRange = 'priceRange' in food ? food.priceRange : '';
   const specialty = 'specialty' in food ? food.specialty : '';
